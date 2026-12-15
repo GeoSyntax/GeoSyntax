@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="66" viewBox="0 0 860 66" fill="none">
+  <style>
+    .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+</style>
+  <rect x="0.75" y="0.75" width="858.5" height="64.5" rx="12" fill="#1c1a17" stroke="#302c26" stroke-width="1.2"/>
+  <rect x="22" y="23" width="20" height="20" rx="2.5" fill="#d64e3f" opacity="0.92"/>
+  <text x="32" y="37.2" text-anchor="middle" class="serif" font-size="11.5" font-weight="600" fill="#fbf9f4">坤</text>
+  <text x="52" y="37.5" class="sans" font-size="12.5" font-weight="600" fill="#ebe6da">另有自用小件 · Coop 桌面 GUI Agent：</text>
+  <text x="292" y="37.5" class="sans" font-size="12.2" fill="#928b7e">放弃高频截屏，改用系统语义控件树快照与 MD5 状态哈希缓存替 AI 认路。</text>
+  <text x="836" y="37.5" text-anchor="end" class="sans" font-size="12" font-weight="500" fill="#d64e3f">读这篇手记 →</text>
+</svg>

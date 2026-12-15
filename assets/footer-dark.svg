@@ -2,24 +2,24 @@
   <defs>
     <linearGradient id="fpaper" x1="0" y1="0" x2="860" y2="94" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#1c1a17"/>
-      <stop offset="100%" stop-color="#161513"/>
+      <stop offset="100%" stop-color="#151412"/>
     </linearGradient>
     <clipPath id="fClip"><rect x="1" y="1" width="858" height="92" rx="12"/></clipPath>
     <style>
-      .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
-      .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
-      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    </style>
+    .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+</style>
   </defs>
-  <rect x="0.75" y="0.75" width="858.5" height="92.5" rx="12" fill="url(#fpaper)" stroke="#2e2b26" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="858.5" height="92.5" rx="12" fill="url(#fpaper)" stroke="#302c26" stroke-width="1.2"/>
   <g clip-path="url(#fClip)">
-    <path d="M-10 80 Q 190 54 380 74 T 870 68 L 870 96 L -10 96 Z" fill="#6a655c" opacity="0.14"/>
-    <rect x="26" y="25" width="18" height="18" rx="2" fill="#1b1916" stroke="#d65243" stroke-width="1.1"/>
-    <text x="35" y="38" text-anchor="middle" class="serif" font-size="11" font-weight="600" fill="#d65243">思</text>
-    <text x="54" y="39" class="serif" font-size="14.5" font-weight="600" fill="#ece6da">坤舆格物轩 · GeoSyntax</text>
-    <text x="26" y="65" class="sans" font-size="12" fill="#8c857a">也在研究 AI 网关、模型中转，或者有好玩的小点子？欢迎随时写信聊聊。</text>
+    <path d="M-10 82 Q 190 56 380 76 T 870 68 L 870 96 L -10 96 Z" fill="#999285" opacity="0.12"/>
+    <rect x="26" y="24" width="19" height="19" rx="2.2" fill="#2c1d1a" stroke="#a8473c" stroke-width="1.1"/>
+    <text x="35.5" y="37.8" text-anchor="middle" class="serif" font-size="11" font-weight="600" fill="#d64e3f">坤</text>
+    <text x="54" y="38.5" class="serif" font-size="14.8" font-weight="600" fill="#ebe6da" letter-spacing="0.4">坤舆格物轩 · GeoSyntax</text>
+    <text x="26" y="65" class="sans" font-size="12.2" fill="#928b7e">也在研究 AI 网关、模型中转或本地桌面 Agent？欢迎随时写信聊聊。</text>
 
-    <rect x="614" y="29" width="220" height="34" rx="17" fill="#23201c" stroke="#38342d"/>
-    <text x="724" y="50" text-anchor="middle" class="mono" font-size="11.5" fill="#c3bbb0">✉ haoyug313@gmail.com</text>
+    <rect x="614" y="29" width="220" height="34" rx="17" fill="#24211d" fill-opacity="0.84" stroke="#38332c"/>
+    <text x="724" y="50" text-anchor="middle" class="mono" font-size="11.5" fill="#c7c0b2">✉ haoyug313@gmail.com</text>
   </g>
 </svg>
