@@ -85,8 +85,8 @@
     <text x="52" y="40.5" text-anchor="middle" class="serif" font-size="10" font-weight="600" fill="#d65243">坤</text>
     <text x="68" y="41" class="serif" font-size="12.5" font-weight="600" fill="#ece6da">坤舆格物轩</text>
 
-    <rect x="658" y="22" width="168" height="30" rx="15" fill="#23201c" fill-opacity="0.78" stroke="#38342d"/>
-    <text x="742" y="41" text-anchor="middle" class="mono" font-size="11" fill="#c3bbb0">dxghy.me  ·  数字小站 ↗</text>
+    <rect x="614" y="22" width="212" height="30" rx="15" fill="#23201c" fill-opacity="0.78" stroke="#38342d"/>
+    <text x="720" y="41" text-anchor="middle" class="mono" font-size="11" fill="#c3bbb0">blog.ghy.ccwu.cc · 小站 ↗</text>
 
     <!-- Main Editorial Greeting -->
     <text x="36" y="128" class="serif" font-size="40" font-weight="700" fill="#ece6da" letter-spacing="0.5">你好，我是 GeoSyntax</text>
