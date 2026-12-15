@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="114" viewBox="0 0 860 114" fill="none">
+  <defs>
+    <clipPath id="botClip">
+      <path d="M1 0 H859 V98 Q859 113 844 113 H16 Q1 113 1 98 Z"/>
+    </clipPath>
+    <style>
+    .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+</style>
+  </defs>
+  <g clip-path="url(#botClip)">
+    <rect x="0" y="0" width="860" height="114" fill="#161412"/>
+    <line x1="34" y1="8" x2="826" y2="8" stroke="#2b2722" stroke-width="1"/>
+    <path d="M-10 92 Q 190 62 390 84 T 870 76 L 870 114 L -10 114 Z" fill="#999285" opacity="0.13"/>
+    <rect x="34" y="30" width="19" height="19" rx="2.2" fill="#2c1d1a" stroke="#a8473c" stroke-width="1.1"/>
+    <text x="43.5" y="43.8" text-anchor="middle" class="serif" font-size="11" font-weight="600" fill="#d64e3f">坤</text>
+    <text x="62" y="44.5" class="serif" font-size="14.5" font-weight="600" fill="#ebe6da" letter-spacing="0.4">坤舆格物轩 · GeoSyntax</text>
+    <text x="34" y="72" class="sans" font-size="12" fill="#948d80">也在研究 AI 网关、模型中转或本地桌面 Agent？欢迎随时写信聊聊。</text>
+
+    <rect x="606" y="34" width="220" height="34" rx="17" fill="#24211d" fill-opacity="0.86" stroke="#3b362e"/>
+    <text x="716" y="55" text-anchor="middle" class="mono" font-size="11.5" fill="#c7c0b2">✉ haoyug313@gmail.com</text>
+
+    <!-- Mounted scroll bottom band (卷尾装裱边) -->
+    <rect x="0" y="104" width="860" height="10" fill="#26231e"/>
+    <line x1="0" y1="104" x2="860" y2="104" stroke="#3d3830" stroke-width="0.9"/>
+  </g>
+
+  <path d="M0.75 0 V98 Q0.75 113.25 16 113.25 H844 Q859.25 113.25 859.25 98 V0" stroke="#332f29" stroke-width="1.5" fill="none"/>
+  <path d="M8.5 0 V96 Q8.5 104 16.5 104 H843.5 Q851.5 104 851.5 96 V0" stroke="#26231e" stroke-width="0.9" fill="none"/>
+</svg>

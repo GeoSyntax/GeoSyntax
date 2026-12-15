@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="186" viewBox="0 0 430 186" fill="none">
+  <style>
+    .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+</style>
+  <rect x="0" y="0" width="430" height="186" fill="#f6f2e9"/>
+  
+  <line x1="429.25" y1="0" x2="429.25" y2="186" stroke="#d9d1c2" stroke-width="1.5"/>
+  <line x1="421.5" y1="0" x2="421.5" y2="186" stroke="#e6dfd2" stroke-width="0.9"/>
+
+  <rect x="8" y="6" width="388" height="172" rx="10" fill="#fbf9f4" stroke="#e2dbd0" stroke-width="1.1"/>
+  <path d="M18 24 L18 16 L26 16" stroke="#b5ac9d" stroke-width="1.05" fill="none"/>
+  <path d="M378 16 L386 16 L386 24" stroke="#b5ac9d" stroke-width="1.05" fill="none"/>
+  <path d="M18 160 L18 168 L26 168" stroke="#b5ac9d" stroke-width="1.05" fill="none"/>
+  <path d="M378 168 L386 168 L386 160" stroke="#b5ac9d" stroke-width="1.05" fill="none"/>
+
+  <text x="28" y="37" class="mono" font-size="10.8" fill="#6f695f">2026.11.12  ·  约 5 分钟</text>
+  <rect x="296" y="23" width="80" height="20" rx="10" fill="#eee9df"/>
+  <text x="336" y="36.5" text-anchor="middle" class="sans" font-size="10.2" fill="#585249">AI 安全</text>
+
+  <text x="28" y="66" class="serif" font-size="14.5" font-weight="700" fill="#1f1e1c">当 System Prompt 不再是保险箱：</text>
+  <text x="28" y="87" class="serif" font-size="14.5" font-weight="700" fill="#1f1e1c">桌面 AI 客户端的提示词边界与纵深防御</text>
+
+  <text x="28" y="114" class="sans" font-size="11.4" fill="#6f695f">从客户端架构与安全边界视角剖析提示词为何无法</text>
+  <text x="28" y="132" class="sans" font-size="11.4" fill="#6f695f">单独充当信任防线，以及 AI 应用该如何做纵深防御。</text>
+
+  <line x1="28" y1="147" x2="376" y2="147" stroke="#e3dccf" stroke-width="0.9"/>
+  <text x="28" y="163" class="sans" font-size="10.8" fill="#999184">展卷细读</text>
+  <text x="376" y="163" text-anchor="end" class="sans" font-size="11.2" fill="#999184">→</text>
+</svg>

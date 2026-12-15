@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="352" viewBox="0 0 860 352" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="0" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191714"/>
+      <stop offset="100%" stop-color="#161412"/>
+    </linearGradient>
+    <linearGradient id="mFar" x1="0" y1="176" x2="0" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#999285" stop-opacity="0.15"/>
+      <stop offset="85%" stop-color="#161412" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#161412" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mMid" x1="0" y1="218" x2="0" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b5aea0" stop-opacity="0.17"/>
+      <stop offset="88%" stop-color="#161412" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#161412" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mNear" x1="0" y1="254" x2="0" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d6cfc1" stop-opacity="0.20"/>
+      <stop offset="92%" stop-color="#161412" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#161412" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="topClip">
+      <path d="M16 1 H844 Q859 1 859 16 V352 H1 V16 Q1 1 16 1 Z"/>
+    </clipPath>
+    <style>
+    .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      .sway { transform-origin: 736px 352px; animation: swayA 8s ease-in-out infinite; }
+      .sway2 { transform-origin: 590px 352px; animation: swayB 10.5s ease-in-out infinite; }
+      .swayTop { transform-origin: 24px 12px; animation: swayB 11.5s ease-in-out infinite; }
+      @keyframes swayA { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.1deg); } }
+      @keyframes swayB { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-0.9deg); } }
+      @media (prefers-reduced-motion: reduce) { .sway, .sway2, .swayTop { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#topClip)">
+    <rect x="0" y="0" width="860" height="352" fill="url(#heroBg)"/>
+
+    <!-- Subtle mounted scroll top band (卷首装裱边) -->
+    <rect x="0" y="0" width="860" height="10" fill="#26231e"/>
+    <line x1="0" y1="10" x2="860" y2="10" stroke="#3d3830" stroke-width="0.9"/>
+
+    <!-- Layered misty mountains melting seamlessly into the scroll body -->
+    <path d="M-20 272 Q 112 240 248 258 T 520 226 Q 648 196 756 230 T 890 218 L 890 352 L -20 352 Z" fill="url(#mFar)"/>
+    <path d="M-20 298 Q 140 268 308 286 T 618 250 Q 736 228 882 258 L 882 352 L -20 352 Z" fill="url(#mMid)"/>
+    <path d="M530 352 Q 630 280 742 268 Q 814 260 886 286 L 886 352 Z" fill="url(#mNear)"/>
+
+    <!-- Delicate top-left hanging bamboo sprig -->
+    <g class="swayTop" fill="#9d9689" stroke="#9d9689" opacity="0.24">
+      <path d="M124 10 Q 70 24 22 28 Q 6 30 -8 24" fill="none" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M48 27 C 28 36 12 48 0 62 C 16 52 32 40 48 27 Z"/>
+      <path d="M42 30 C 32 46 26 62 22 80 C 30 64 36 47 42 30 Z" opacity="0.8"/>
+      <path d="M88 18 C 76 34 66 50 60 66 C 70 52 80 35 88 18 Z" opacity="0.7"/>
+    </g>
+
+    <!-- Midground pale misty bamboo -->
+    <g class="sway2" fill="#9d9689" stroke="#9d9689" opacity="0.18">
+      <path d="M604 352 Q 590 246 570 144 Q 558 88 544 18" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M572 150 C 544 138 516 134 488 140 C 516 148 544 152 572 150 Z"/>
+      <path d="M570 148 C 550 124 526 108 500 98 C 524 116 546 132 570 148 Z"/>
+      <path d="M560 96 C 586 84 614 78 640 82 C 612 92 586 98 560 96 Z"/>
+      <path d="M588 228 C 560 218 532 218 506 226 C 534 230 562 232 588 228 Z"/>
+    </g>
+
+    <!-- Expressive foreground ink bamboo -->
+    <g class="sway" fill="#d6cfc1" stroke="#d6cfc1">
+      <path d="M744 354 Q 732 270 716 192" fill="none" stroke-width="5.0" stroke-linecap="round" opacity="0.86"/>
+      <path d="M715 188 Q 700 128 682 72" fill="none" stroke-width="3.8" stroke-linecap="round" opacity="0.82"/>
+      <path d="M681 68 Q 670 38 660 8" fill="none" stroke-width="2.8" stroke-linecap="round" opacity="0.72"/>
+      <path d="M776 354 Q 764 274 748 204" fill="none" stroke-width="2.6" stroke-linecap="round" opacity="0.46"/>
+      <line x1="744" y1="234" x2="754" y2="231" stroke-width="1.4" opacity="0.52"/>
+      <line x1="710" y1="190" x2="722" y2="187" stroke-width="2.0" opacity="0.90"/>
+      <line x1="676" y1="70" x2="688" y2="67" stroke-width="1.7" opacity="0.84"/>
+      <line x1="726" y1="270" x2="739" y2="267" stroke-width="2.1" opacity="0.88"/>
+      <path d="M714 186 Q 686 172 654 162" fill="none" stroke-width="1.4" opacity="0.74"/>
+      <path d="M698 128 Q 730 114 764 106" fill="none" stroke-width="1.4" opacity="0.72"/>
+      <path d="M730 254 Q 698 242 666 236" fill="none" stroke-width="1.3" opacity="0.68"/>
+      <path d="M660 164 C 628 154 594 154 564 166 C 596 168 628 168 660 164 Z" opacity="0.86"/>
+      <path d="M666 166 C 636 172 606 186 580 204 C 610 192 638 178 666 166 Z" opacity="0.76"/>
+      <path d="M676 160 C 656 140 630 124 602 116 C 628 132 652 146 676 160 Z" opacity="0.64"/>
+      <path d="M750 109 C 770 100 790 98 806 102 C 788 108 770 112 750 109 Z" opacity="0.82"/>
+      <path d="M746 112 C 766 118 786 128 802 142 C 784 132 766 122 746 112 Z" opacity="0.72"/>
+      <path d="M732 118 C 748 100 766 86 784 78 C 766 92 750 104 732 118 Z" opacity="0.58"/>
+      <path d="M672 238 C 640 230 608 234 582 246 C 610 244 642 244 672 238 Z" opacity="0.74"/>
+      <path d="M680 240 C 652 248 626 264 602 282 C 630 268 656 254 680 240 Z" opacity="0.62"/>
+    </g>
+
+    <!-- Vertical poetic inscription + vermilion seal -->
+    <text x="822" y="102" class="serif" font-size="11" fill="#948d80" opacity="0.62" writing-mode="tb" letter-spacing="3.5">清风拂竹 · 格物致知</text>
+    <rect x="813.5" y="282" width="17" height="17" rx="2.2" fill="#d64e3f" opacity="0.90"/>
+    <text x="822" y="294.2" text-anchor="middle" class="serif" font-size="10" font-weight="700" fill="#fbf9f4">坤</text>
+
+    <!-- Top Floating Liquid-Glass Pills -->
+    <rect x="34" y="32" width="118" height="30" rx="15" fill="#24211d" fill-opacity="0.86" stroke="#3b362e"/>
+    <line x1="48" y1="33" x2="138" y2="33" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9"/>
+    <rect x="44" y="39" width="16" height="16" rx="2.2" fill="#2c1d1a" stroke="#a8473c" stroke-width="1"/>
+    <text x="52" y="50.5" text-anchor="middle" class="serif" font-size="10" font-weight="600" fill="#d64e3f">坤</text>
+    <text x="68" y="51.2" class="serif" font-size="12.5" font-weight="600" fill="#ebe6da" letter-spacing="0.6">坤舆格物轩</text>
+
+    <rect x="572" y="32" width="254" height="30" rx="15" fill="#24211d" fill-opacity="0.86" stroke="#3b362e"/>
+    <line x1="588" y1="33" x2="810" y2="33" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9"/>
+    <text x="699" y="51" text-anchor="middle" class="mono" font-size="10.8" fill="#c7c0b2">blog.ghy.ccwu.cc · 独立水墨小站 ↗</text>
+
+    <!-- Main Editorial Greeting -->
+    <text x="36" y="144" class="serif" font-size="39" font-weight="700" fill="#ebe6da" letter-spacing="0.4">你好，我是 GeoSyntax</text>
+    <rect x="436" y="118" width="24" height="24" rx="2.5" fill="#2c1d1a" stroke="#a8473c" stroke-width="1.2"/>
+    <text x="448" y="135" text-anchor="middle" class="serif" font-size="13.5" font-weight="600" fill="#d64e3f">印</text>
+
+    <text x="36" y="182" class="serif" font-size="15.5" font-weight="500" fill="#c7c0b2" letter-spacing="0.2">折腾 AI 网关与推理调度 · 也拿 AI 造些趁手的小玩意</text>
+    <text x="36" y="214" class="sans" font-size="13" fill="#948d80">从地理信息出发，一路拐进大模型的底层链路。</text>
+    <text x="36" y="236" class="sans" font-size="13" fill="#948d80">习惯把黑盒拆开看清每一毫秒的流向，也把日常手边的小痛点打磨成顺手的小工具。</text>
+
+    <!-- Calm Pill CTAs -->
+    <rect x="36" y="268" width="144" height="36" rx="18" fill="#ebe6da"/>
+    <text x="108" y="290.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#151412">进入博客 · 阅读随笔</text>
+
+    <rect x="192" y="268" width="142" height="36" rx="18" fill="#24211d" fill-opacity="0.86" stroke="#3b362e"/>
+    <line x1="208" y1="269" x2="318" y2="269" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9"/>
+    <text x="263" y="290.5" text-anchor="middle" class="sans" font-size="12.5" fill="#c7c0b2">✦ 7 篇原创随笔</text>
+
+    <text x="354" y="290.5" class="sans" font-size="12.5" fill="#948d80">· 独立主页 geosyntax.github.io</text>
+
+    <!-- Bottom continuous divider inside the scroll -->
+    <line x1="34" y1="342" x2="826" y2="342" stroke="#2b2722" stroke-width="1"/>
+  </g>
+
+  <!-- Continuous top + side scroll border (open bottom to join seamlessly with next slice) -->
+  <path d="M0.75 352 V16 Q0.75 0.75 16 0.75 H844 Q859.25 0.75 859.25 16 V352" stroke="#332f29" stroke-width="1.5" fill="none"/>
+  <path d="M8.5 352 V18 Q8.5 10 16.5 10 H843.5 Q851.5 10 851.5 18 V352" stroke="#26231e" stroke-width="0.9" fill="none"/>
+</svg>
