@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="106" viewBox="0 0 860 106" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="860" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .wave { stroke-dasharray: 18 14; animation: drift 4s linear infinite; }
+      @keyframes drift {
+        from { stroke-dashoffset: 64; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="858.5" height="104.5" rx="14" fill="url(#fbg)" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M16 86 Q 150 64, 290 84 T 570 82 T 844 84" stroke="url(#waveGrad)" stroke-width="2" fill="none" class="wave"/>
+
+  <text x="28" y="42" class="mono" font-size="13" font-weight="600" fill="#e2e8f0">Stay curious. Break black boxes. Ship weird tools.</text>
+  <text x="28" y="64" class="sans" font-size="12" fill="#94a3b8">也在折腾 AI 网关、模型中转或有意思的 Agent？随时来聊。</text>
+
+  <rect x="598" y="28" width="236" height="36" rx="18" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="716" y="50" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#7dd3fc">✉ haoyug313@gmail.com</text>
+</svg>
