@@ -5,11 +5,11 @@
       <stop offset="55%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 60) rotate(25) scale(300 180)">
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 60) rotate(25) scale(320 190)">
       <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 260) rotate(-20) scale(280 180)">
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 260) rotate(-20) scale(300 190)">
       <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
@@ -49,93 +49,79 @@
     </style>
   </defs>
 
-  <!-- Outer Frame -->
-  <rect x="0.75" y="0.75" width="858.5" height="314.5" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
-  <rect x="1" y="1" width="858" height="314" rx="18" fill="url(#dotGrid)"/>
-  <rect x="1" y="1" width="858" height="314" rx="18" fill="url(#glowCyan)"/>
-  <rect x="1" y="1" width="858" height="314" rx="18" fill="url(#glowViolet)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="314.5" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="314" rx="16" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="858" height="314" rx="16" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="858" height="314" rx="16" fill="url(#glowViolet)"/>
 
-  <!-- Top Browser / Blog Bar -->
   <line x1="1" y1="40" x2="859" y2="40" stroke="#1e293b" stroke-width="1"/>
   <circle cx="24" cy="20" r="5" fill="#ef4444" fill-opacity="0.85"/>
   <circle cx="41" cy="20" r="5" fill="#f59e0b" fill-opacity="0.85"/>
   <circle cx="58" cy="20" r="5" fill="#22c55e" fill-opacity="0.85"/>
   <text x="80" y="24" class="mono" font-size="11.5" fill="#64748b" letter-spacing="0.6">geosyntax.lab  //  AI GATEWAY &amp; INDIE BLOG</text>
 
-  <!-- Right Online Pill -->
   <rect x="688" y="9" width="150" height="22" rx="11" fill="#0f2922" stroke="#10b981" stroke-opacity="0.45"/>
   <circle cx="703" cy="20" r="3.5" fill="#34d399" class="pulse"/>
   <text x="714" y="23.5" class="mono" font-size="10.5" fill="#6ee7b7" font-weight="600">ONLINE · TINKERING</text>
 
-  <!-- Left Editorial Content -->
-  <text x="34" y="76" class="mono" font-size="11.5" fill="#38bdf8" letter-spacing="1.2">HELLO WORLD · 欢迎来到我的数字实验室</text>
+  <text x="34" y="76" class="mono" font-size="11.5" font-weight="600" fill="#38bdf8" letter-spacing="1.2">HELLO WORLD · 欢迎来到我的数字实验室</text>
   <text x="34" y="128" class="sans" font-size="44" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.8">GeoSyntax</text>
   <text x="278" y="125" class="sans" font-size="17" font-weight="600" fill="#94a3b8">/ 郭浩宇</text>
 
-  <text x="34" y="164" class="sans" font-size="15.5" font-weight="600" fill="#e2e8f0">AI 网关与中转折腾者  ×  野生 AI 工具制造机</text>
-  <text x="34" y="196" class="sans" font-size="13" fill="#94a3b8">喜欢把黑盒拆开看清请求怎么流转，也爱拿 AI 把脑洞</text>
-  <text x="34" y="218" class="sans" font-size="13" fill="#94a3b8">搓成真能跑的玩具——从推理网关、中转对抗到桌面 Agent。</text>
+  <text x="34" y="164" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">AI 网关与中转折腾者  ×  野生 AI 工具制造机</text>
+  <text x="34" y="196" class="sans" font-size="13" fill="#cbd5e1">喜欢把黑盒拆开看清请求怎么流转，也爱拿 AI 把脑洞</text>
+  <text x="34" y="218" class="sans" font-size="13" fill="#cbd5e1">搓成真能跑的玩具——从推理网关、中转对抗到桌面 Agent。</text>
 
-  <!-- Glowing Feature Chips -->
-  <rect x="34" y="246" width="136" height="30" rx="15" fill="#082f49" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <rect x="34" y="246" width="136" height="30" rx="15" fill="#082f49" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.55"/>
   <text x="102" y="265" text-anchor="middle" class="mono" font-size="11.5" fill="#7dd3fc" font-weight="600">AI Gateway &amp; Proxy</text>
 
-  <rect x="180" y="246" width="122" height="30" rx="15" fill="#451a03" fill-opacity="0.55" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <rect x="180" y="246" width="122" height="30" rx="15" fill="#451a03" fill-opacity="0.85" stroke="#fbbf24" stroke-opacity="0.55"/>
   <text x="241" y="265" text-anchor="middle" class="mono" font-size="11.5" fill="#fde68a" font-weight="600">Entropy Probe</text>
 
-  <rect x="312" y="246" width="134" height="30" rx="15" fill="#2e1065" fill-opacity="0.6" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <rect x="312" y="246" width="134" height="30" rx="15" fill="#2e1065" fill-opacity="0.85" stroke="#a78bfa" stroke-opacity="0.55"/>
   <text x="379" y="265" text-anchor="middle" class="mono" font-size="11.5" fill="#ddd6fe" font-weight="600">Coop GUI Agent</text>
 
-  <!-- Right Panel: Animated AI Gateway Topology -->
   <rect x="488" y="58" width="346" height="236" rx="14" fill="#0b1120" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2"/>
   <line x1="488" y1="88" x2="834" y2="88" stroke="#1e293b" stroke-width="1"/>
   <circle cx="504" cy="73" r="3.5" fill="#38bdf8" class="pulse"/>
-  <text x="515" y="77" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="0.8">LIVE GATEWAY TOPOLOGY</text>
-  <text x="820" y="77" text-anchor="end" class="mono" font-size="10" fill="#34d399">200 OK</text>
+  <text x="515" y="77" class="mono" font-size="10.5" fill="#94a3b8" font-weight="600" letter-spacing="0.8">LIVE GATEWAY TOPOLOGY</text>
+  <text x="820" y="77" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#34d399">200 OK</text>
 
-  <!-- Base Paths (faint) -->
   <path d="M566 176 L608 176" stroke="#1e293b" stroke-width="2.2"/>
   <path d="M700 164 C724 164, 720 120, 742 120" stroke="#1e293b" stroke-width="2" fill="none"/>
   <path d="M700 176 L742 176" stroke="#1e293b" stroke-width="2" fill="none"/>
   <path d="M700 188 C724 188, 720 232, 742 232" stroke="#1e293b" stroke-width="2" fill="none"/>
 
-  <!-- Animated Glowing Packet Streams -->
   <path d="M566 176 L608 176" stroke="#38bdf8" stroke-width="2.2" class="flowIn"/>
-  <path d="M700 164 C724 164, 720 120, 742 120" stroke="#22d3ee" stroke-width="2.2" fill="none" class="flow1"/>
+  <path d="M700 164 C724 164, 720 120, 742 120" stroke="#38bdf8" stroke-width="2.2" fill="none" class="flow1"/>
   <path d="M700 176 L742 176" stroke="#34d399" stroke-width="2.2" fill="none" class="flow2"/>
   <path d="M700 188 C724 188, 720 232, 742 232" stroke="#fbbf24" stroke-width="2.2" fill="none" class="flow3"/>
 
-  <!-- Client Node -->
   <rect x="504" y="152" width="62" height="48" rx="10" fill="#111c33" stroke="#334155"/>
-  <text x="535" y="173" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#e2e8f0">REQ</text>
+  <text x="535" y="173" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">REQ</text>
   <text x="535" y="189" text-anchor="middle" class="mono" font-size="9.5" fill="#64748b">Client</text>
 
-  <!-- Gateway Core Node -->
   <rect x="608" y="138" width="92" height="76" rx="12" fill="#0f172a" stroke="url(#coreStroke)" stroke-width="1.8" class="breathe"/>
   <text x="654" y="162" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">GATEWAY</text>
   <line x1="622" y1="171" x2="686" y2="171" stroke="#1e293b"/>
-  <text x="654" y="186" text-anchor="middle" class="mono" font-size="9.5" fill="#7dd3fc">KV Affinity</text>
-  <text x="654" y="201" text-anchor="middle" class="mono" font-size="9.5" fill="#c4b5fd">Slot · 32K</text>
+  <text x="654" y="186" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#38bdf8">KV Affinity</text>
+  <text x="654" y="201" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#a78bfa">Slot · 32K</text>
 
-  <!-- Target Node 1: KV Cluster -->
-  <rect x="742" y="101" width="78" height="38" rx="9" fill="#0d1b2a" stroke="#22d3ee" stroke-opacity="0.5"/>
-  <circle cx="754" cy="120" r="3" fill="#22d3ee" class="pulse"/>
-  <text x="762" y="117" class="mono" font-size="10" font-weight="600" fill="#e2e8f0">KV Node</text>
-  <text x="762" y="130" class="mono" font-size="8.5" fill="#7dd3fc">Flagship</text>
+  <rect x="742" y="101" width="78" height="38" rx="9" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.65"/>
+  <circle cx="754" cy="120" r="3" fill="#38bdf8" class="pulse"/>
+  <text x="762" y="117" class="mono" font-size="10" font-weight="700" fill="#f8fafc">KV Node</text>
+  <text x="762" y="130" class="mono" font-size="8.5" fill="#38bdf8">Flagship</text>
 
-  <!-- Target Node 2: Proxy Pool -->
-  <rect x="742" y="157" width="78" height="38" rx="9" fill="#0b221c" stroke="#34d399" stroke-opacity="0.5"/>
+  <rect x="742" y="157" width="78" height="38" rx="9" fill="#111c33" stroke="#34d399" stroke-opacity="0.65"/>
   <circle cx="754" cy="176" r="3" fill="#34d399" class="pulse"/>
-  <text x="762" y="173" class="mono" font-size="10" font-weight="600" fill="#e2e8f0">Proxy</text>
-  <text x="762" y="186" class="mono" font-size="8.5" fill="#6ee7b7">Mix Pool</text>
+  <text x="762" y="173" class="mono" font-size="10" font-weight="700" fill="#f8fafc">Proxy</text>
+  <text x="762" y="186" class="mono" font-size="8.5" fill="#34d399">Mix Pool</text>
 
-  <!-- Target Node 3: Entropy Probe -->
-  <rect x="742" y="213" width="78" height="38" rx="9" fill="#251a08" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <rect x="742" y="213" width="78" height="38" rx="9" fill="#111c33" stroke="#fbbf24" stroke-opacity="0.65"/>
   <circle cx="754" cy="232" r="3" fill="#fbbf24" class="pulse"/>
-  <text x="762" y="229" class="mono" font-size="10" font-weight="600" fill="#e2e8f0">Probe</text>
-  <text x="762" y="242" class="mono" font-size="8.5" fill="#fde68a">Audit</text>
+  <text x="762" y="229" class="mono" font-size="10" font-weight="700" fill="#f8fafc">Probe</text>
+  <text x="762" y="242" class="mono" font-size="8.5" fill="#fbbf24">Audit</text>
 
-  <!-- Bottom Telemetry Strip -->
   <line x1="488" y1="266" x2="834" y2="266" stroke="#1e293b" stroke-width="1"/>
-  <text x="504" y="284" class="mono" font-size="10" fill="#64748b">QUEUE: <tspan fill="#34d399">0 timeout</tspan>   ·   CACHE: <tspan fill="#38bdf8">warm</tspan>   ·   PROBE: <tspan fill="#fbbf24">active</tspan></text>
+  <text x="504" y="284" class="mono" font-size="10" fill="#64748b">QUEUE: <tspan fill="#34d399" font-weight="600">0 timeout</tspan>   ·   CACHE: <tspan fill="#38bdf8" font-weight="600">warm</tspan>   ·   PROBE: <tspan fill="#fbbf24" font-weight="600">active</tspan></text>
 </svg>

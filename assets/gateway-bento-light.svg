@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="258" viewBox="0 0 860 258" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="276" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0" y1="0" x2="276" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0" y1="0" x2="276" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <text x="2" y="18" class="mono" font-size="11.5" font-weight="700" fill="#0284c7" letter-spacing="1">01 // GATEWAY &amp; PROXY LAB</text>
+  <text x="210" y="18" class="sans" font-size="12.5" fill="#64748b">— 在 AI 网关与中转世界里深度趟过的水</text>
+
+  <g transform="translate(0, 34)">
+    <rect x="0.75" y="0.75" width="274.5" height="222.5" rx="14" fill="url(#cbg)" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="18" y="1" width="96" height="3" rx="1.5" fill="url(#barCyan)"/>
+    <rect x="18" y="20" width="92" height="22" rx="11" fill="#e0f2fe" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="64" y="34.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#0369a1">SELF-HOSTED</text>
+    <text x="18" y="68" class="sans" font-size="16.5" font-weight="700" fill="#0f172a">自部署推理调度</text>
+    <text x="18" y="98" class="sans" font-size="12.5" fill="#334155">▸ 实例感知与 KV 显存水位路由</text>
+    <text x="18" y="122" class="sans" font-size="12.5" fill="#334155">▸ 槽位准入控速 + 32K 输出护栏</text>
+    <text x="18" y="146" class="sans" font-size="12.5" fill="#334155">▸ 治理放行后推理侧排队超时</text>
+    <text x="18" y="170" class="sans" font-size="12.5" fill="#334155">▸ 昼夜潮汐错峰与冷启动防雪崩</text>
+    <line x1="18" y1="190" x2="258" y2="190" stroke="#e2e8f0"/>
+    <text x="18" y="209" class="mono" font-size="10.5" fill="#64748b">Kong · KV Cache · Rate Limit</text>
+  </g>
+
+  <g transform="translate(292, 34)">
+    <rect x="0.75" y="0.75" width="274.5" height="222.5" rx="14" fill="url(#cbg)" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="18" y="1" width="96" height="3" rx="1.5" fill="url(#barViolet)"/>
+    <rect x="18" y="20" width="96" height="22" rx="11" fill="#ede9fe" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="66" y="34.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#6d28d9">MODEL PROXY</text>
+    <text x="18" y="68" class="sans" font-size="16.5" font-weight="700" fill="#0f172a">中转网关与协议实验</text>
+    <text x="18" y="98" class="sans" font-size="12.5" fill="#334155">▸ 大小模型意图混流透明降本</text>
+    <text x="18" y="122" class="sans" font-size="12.5" fill="#334155">▸ 临界 TTL 探针长缓存保活</text>
+    <text x="18" y="146" class="sans" font-size="12.5" fill="#334155">▸ 跨境双线加速与多级号池调度</text>
+    <text x="18" y="170" class="sans" font-size="12.5" fill="#334155">▸ 多模态 / 非标协议转标准接口</text>
+    <line x1="18" y1="190" x2="258" y2="190" stroke="#e2e8f0"/>
+    <text x="18" y="209" class="mono" font-size="10.5" fill="#64748b">New-API · Mix Routing · Pool</text>
+  </g>
+
+  <g transform="translate(584, 34)">
+    <rect x="0.75" y="0.75" width="274.5" height="222.5" rx="14" fill="url(#cbg)" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="18" y="1" width="96" height="3" rx="1.5" fill="url(#barAmber)"/>
+    <rect x="18" y="20" width="92" height="22" rx="11" fill="#fef3c7" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <text x="64" y="34.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#b45309">RED / BLUE</text>
+    <text x="18" y="68" class="sans" font-size="16.5" font-weight="700" fill="#0f172a">模型质检与反掺水</text>
+    <text x="18" y="98" class="sans" font-size="12.5" fill="#334155">▸ 拆解静默降档与伪流式套路</text>
+    <text x="18" y="122" class="sans" font-size="12.5" fill="#334155">▸ 全动态随机熵 + 内存合成图音</text>
+    <text x="18" y="146" class="sans" font-size="12.5" fill="#334155">▸ 服务端加密探测防意图劫持</text>
+    <text x="18" y="170" class="sans" font-size="12.5" fill="#334155">▸ 客户端特征识别与防套壳溯源</text>
+    <line x1="18" y1="190" x2="258" y2="190" stroke="#e2e8f0"/>
+    <text x="18" y="209" class="mono" font-size="10.5" fill="#64748b">Entropy · Probe · Anti-Cheat</text>
+  </g>
+</svg>
