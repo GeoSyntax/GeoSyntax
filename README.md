@@ -1,119 +1,35 @@
-<div align="center">
+### Hi，我是郭浩宇（GeoSyntax）
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=126&color=0:292524,100:451a03&text=GeoSyntax&fontColor=ffffff&fontSize=42&desc=Python%20Backend%20%C2%B7%20AI%20Agent%20%C2%B7%20RAG%20%C2%B7%20Full-stack%20Practice&descSize=16&descAlignY=74" alt="GeoSyntax" width="100%" />
+一边折腾 **AI 网关与模型中转**，一边拿 AI 当杠杆，把冒出来的各种点子做成真能跑的工具。
 
-<br />
+比起纯写业务 CRUD，我更着迷于“把黑盒拆开看看里面到底怎么转的”——无论是推理集群的显存与排队超时、中转上游的掺水门道，还是让 AI 直接接管桌面控件干活。
 
-[![School](https://img.shields.io/badge/新疆大学-地理信息科学-292524?style=flat-square)](#)
-[![Email](https://img.shields.io/badge/Email-20231212219%40stu.xju.edu.cn-292524?style=flat-square&logo=gmail&logoColor=white)](mailto:20231212219@stu.xju.edu.cn)
-[![Focus](https://img.shields.io/badge/Focus-AI%20Agent%20%2F%20RAG-b45309?style=flat-square)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-GeoSyntax-059669?style=flat-square&logo=github&logoColor=white)](https://github.com/GeoSyntax)
+---
 
-</div>
+#### 🔀 在 AI 网关与中转里的折腾
 
-## 👋 About Me
+对「一条请求发出去之后到底经历了什么」有重度好奇，企业自部署网关和商业模型中转平台都深度趟过水：
 
-新疆大学地理信息科学本科生。  
-主线关注 **Python 后端、AI Agent、RAG 系统、全栈应用实践**。
+- **推理路由与稳定性**：做过自部署模型网关的实例感知路由、KV Cache 亲和调度、槽位准入控速与放行后排队超时治理，也折腾过昼夜潮汐错峰与冷启动防雪崩。
+- **中转网关与协议实验**：实战过大小模型意图混流、长上下文缓存保活、跨境低延迟加速与号池治理，也折腾过不少非标 / 多模态协议转 OpenAI 标准接口的代理实验。
+- **模型质检与反掺水对抗**：出于“别糊弄我”的执念，研究过模型指纹、伪流式与意图劫持，写过全动态随机熵探针和加密探测去揪出偷偷降档掺水的上游渠道。
 
-我希望和 Agent 一起学习、拆解问题、完成项目。  
-目标是把复杂知识和工具变得更容易使用，做出能解决真实问题的产品。
+---
 
-<table>
-  <tr>
-    <td width="33%">
-      <b>AI Agent</b><br />
-      工具调用、任务规划、状态流转、可观察工作流
-    </td>
-    <td width="33%">
-      <b>RAG Systems</b><br />
-      检索融合、知识库组织、流式问答、上下文治理
-    </td>
-    <td width="33%">
-      <b>Full-stack Practice</b><br />
-      Python 后端、React 前端、接口设计、项目部署
-    </td>
-  </tr>
-</table>
+#### 🧪 用 AI 造过的一些好玩东西
 
-## 🚀 Featured Work
+遇到痛点或者突然冒出点子，就喜欢直接拿 AI 搭一版能跑的出来玩：
 
-<table>
-  <tr>
-    <td width="33%">
-      <b>Multi-Agent 智能研究助手</b><br /><br />
-      将复杂问题拆分为规划、搜索、分析和写作流程。关注 Agent 状态、工具调用和前端可观察性。<br /><br />
-      <sub>LangGraph · WebSocket · React Flow</sub>
-    </td>
-    <td width="33%">
-      <b>领域文档 RAG 面板</b><br /><br />
-      面向专业文档和代码资料，构建可调试、可流式输出的检索增强问答面板。<br /><br />
-      <sub>FastAPI · SQLite FTS · LanceDB · RRF · SSE</sub>
-    </td>
-    <td width="33%">
-      <b>WebGIS 应用练习</b><br /><br />
-      熟悉 Cesium 与 OpenLayers，能够围绕 WebGIS 数据组织、地图交互和前端可视化做应用练习，并探索其与 Agent / RAG 应用的结合。<br /><br />
-      <sub>Cesium · OpenLayers · GeoJSON · Spatial Data</sub>
-    </td>
-  </tr>
-</table>
+- **[dsh-plugin-time-machine](https://github.com/GeoSyntax/dsh-plugin-time-machine)** — 给 Agent 会话和工作区做的「时光机」插件：支持 checkpoint、安全回滚、DAG 分叉探索与失败反思。
+- **[linuxdo-bot](https://github.com/GeoSyntax/linuxdo-bot)** — Linux.do 关键词监控 Telegram 机器人 + 本地 RAG 检索，自动盯帖查资料。
+- **[xiaozhaogw](https://github.com/GeoSyntax/xiaozhaogw)** — 懒得天天刷招聘官网，顺手搭的 9 家大厂校招岗位自动监控看板 + Actions 定时推送。
+- **[bilibili-auto-subtitle](https://github.com/GeoSyntax/bilibili-auto-subtitle)** / **[threejs-scene-editor](https://github.com/GeoSyntax/threejs-scene-editor)** — 看视频时做的 B 站 AI 字幕自动开启脚本，以及玩 3D 时顺手撸的浏览器端场景编辑器。
+- **Coop 桌面协同智能体（自用折腾中）** — 不走高成本截屏识图，直接递归解析桌面控件树做紧凑语义快照 + UI 状态哈希复用，让 AI 跨工作台自主协同操作。
 
-## ✨ Highlights
+---
 
-| 能力 | 体现 |
-| --- | --- |
-| Agent 工作流 | Planner / Searcher / Analyst / Writer 角色协作 |
-| RAG 检索 | FTS + Vector Search + RRF + Reranking |
-| 流式交互 | WebSocket / SSE 展示任务状态与生成过程 |
-| 前端可视化 | React Flow 展示流程节点和 DAG 状态 |
-| WebGIS | 熟悉 Cesium / OpenLayers，组织 GeoJSON / 空间数据，练习地图交互与前端可视化表达 |
+#### 📮 聊聊
 
-## 🛠️ Tech Stack
+如果你也在做 **AI 网关 / 推理基础设施 / Agent 工具**，或者有好玩的想法想一起折腾，欢迎随时找我聊：
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,vue,js,go,sqlite,postgres,git,github,vscode&perline=6" alt="Tech Stack Icons" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/Agent-LangGraph-b45309?style=flat-square" alt="LangGraph" />
-<img src="https://img.shields.io/badge/RAG-FTS%20%2B%20Vector-059669?style=flat-square" alt="RAG" />
-<img src="https://img.shields.io/badge/Backend-FastAPI-292524?style=flat-square" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Frontend-React%20Flow-292524?style=flat-square" alt="React Flow" />
-
-</div>
-
-| Layer | Stack |
-| --- | --- |
-| AI / Agent | LangGraph, ReAct, Tool Calling, Streaming Events |
-| Retrieval | SQLite FTS, LanceDB, Vector Search, RRF, Reranking |
-| Backend | Python, FastAPI, SQLAlchemy, SQLite |
-| Frontend | TypeScript, React, React Flow, TanStack Query, Vue |
-
-## 🔭 Currently Exploring
-
-- Agent 可观察性与工具调用链路
-- RAG 检索质量与上下文组织
-- AI Agent 辅助学习、编码与项目复盘
-- 可部署的 Python / React 全栈应用
-
-## 📊 GitHub Snapshot
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GeoSyntax&show_icons=true&hide_border=true&theme=gruvbox_light&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeoSyntax&layout=compact&hide_border=true&theme=gruvbox_light&langs_count=8" alt="Top Languages" />
-
-</div>
-
-## 📮 Contact
-
-- Email: 20231212219@stu.xju.edu.cn
-- GitHub: GeoSyntax
-- School: 新疆大学
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=60&section=footer&color=0:292524,100:451a03&text=AI%20Agent%20%C2%B7%20RAG%20%C2%B7%20Python%20Backend%20%C2%B7%20Full-stack%20Practice&fontColor=ffffff&fontSize=16" alt="Footer" width="100%" />
-
-</div>
+- Email：`haoyug313@gmail.com`
