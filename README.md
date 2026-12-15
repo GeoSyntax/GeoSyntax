@@ -1,25 +1,17 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero-light.svg" width="100%" alt="GeoSyntax — AI Gateway & Indie Lab" /></picture>
+<a href="https://dxghy.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero-light.svg" width="100%" alt="坤舆格物轩 · GeoSyntax" /></picture></a>
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-bio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/terminal-bio-light.svg" /><img src="./assets/terminal-bio-light.svg" width="100%" alt="whoami.yaml" /></picture>
+<a href="https://dxghy.me/posts/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-essays-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/section-essays-light.svg" /><img src="./assets/section-essays-light.svg" width="100%" alt="近期随笔" /></picture></a>
+
+<a href="https://dxghy.me/posts/gpt-relay-inspector-forensics/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/essay-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/essay-1-light.svg" /><img src="./assets/essay-1-light.svg" width="49%" alt="GPT Relay Inspector 探针设计拆解" /></picture></a>&nbsp;<a href="https://dxghy.me/posts/ai-client-boundary-security/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/essay-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/essay-2-light.svg" /><img src="./assets/essay-2-light.svg" width="49%" alt="桌面 AI 客户端的提示词边界与纵深防御" /></picture></a>
+
+<a href="https://dxghy.me/posts/team-subscription-grey-market/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/essay-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/essay-3-light.svg" /><img src="./assets/essay-3-light.svg" width="49%" alt="拆解 Team 订阅灰产链路与避坑指南" /></picture></a>&nbsp;<a href="https://dxghy.me/posts/gateway-queue-timeout/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/essay-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/essay-4-light.svg" /><img src="./assets/essay-4-light.svg" width="49%" alt="网关放行之后：一次自部署推理排队超时的排障手记" /></picture></a>
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gateway-bento-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/gateway-bento-light.svg" /><img src="./assets/gateway-bento-light.svg" width="100%" alt="Gateway & Proxy Playground" /></picture>
-
-<br/>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-lab-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/section-lab-light.svg" /><img src="./assets/section-lab-light.svg" width="100%" alt="AI Tinkering Lab" /></picture>
-
-<a href="https://github.com/GeoSyntax/dsh-plugin-time-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-timemachine-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-timemachine-light.svg" /><img src="./assets/card-timemachine-light.svg" width="49%" alt="DSH Time Machine" /></picture></a>&nbsp;<a href="https://github.com/GeoSyntax/linuxdo-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linuxdo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-linuxdo-light.svg" /><img src="./assets/card-linuxdo-light.svg" width="49%" alt="Linux.do Bot + RAG" /></picture></a>
-
-<a href="https://github.com/GeoSyntax/xiaozhaogw"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xiaozhao-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-xiaozhao-light.svg" /><img src="./assets/card-xiaozhao-light.svg" width="49%" alt="校招大厂岗位雷达" /></picture></a>&nbsp;<a href="https://github.com/GeoSyntax/bilibili-auto-subtitle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-toys-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-toys-light.svg" /><img src="./assets/card-toys-light.svg" width="49%" alt="野生 AI 玩具箱 · Coop" /></picture></a>
-
-<br/>
-
-<a href="mailto:haoyug313@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer-light.svg" width="100%" alt="Contact GeoSyntax" /></picture></a>
+<a href="mailto:haoyug313@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer-light.svg" width="100%" alt="坤舆格物轩 · Contact" /></picture></a>
 
 </div>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="168" viewBox="0 0 424 168" fill="none">
+  <style>
+    .serif { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="422.5" height="166.5" rx="12" fill="#fbf9f4" stroke="#e3ddd1" stroke-width="1.2"/>
+  <!-- Delicate Chinese editorial corner brackets -->
+  <path d="M12 20 L12 12 L20 12" stroke="#b8b0a2" stroke-width="1.1" fill="none"/>
+  <path d="M404 12 L412 12 L412 20" stroke="#b8b0a2" stroke-width="1.1" fill="none"/>
+  <path d="M12 148 L12 156 L20 156" stroke="#b8b0a2" stroke-width="1.1" fill="none"/>
+  <path d="M404 156 L412 156 L412 148" stroke="#b8b0a2" stroke-width="1.1" fill="none"/>
+
+  <!-- Date & Tag -->
+  <text x="24" y="34" class="mono" font-size="11" fill="#787166">2026.11.12  ·  约 5 分钟</text>
+  <rect x="336" y="19" width="64" height="21" rx="10.5" fill="#efeae0"/>
+  <text x="368" y="33" text-anchor="middle" class="sans" font-size="10.5" fill="#5e584f">AI 安全</text>
+
+  <!-- Serif Essay Title -->
+  <text x="24" y="64" class="serif" font-size="15.5" font-weight="700" fill="#1f1e1c">当 System Prompt 不再是保险箱：</text>
+  <text x="24" y="86" class="serif" font-size="15.5" font-weight="700" fill="#1f1e1c">桌面 AI 客户端的提示词边界与纵深防御</text>
+
+  <!-- Calm Excerpt -->
+  <text x="24" y="115" class="sans" font-size="12" fill="#787166">从客户端架构与安全边界视角剖析提示词为何无法</text>
+  <text x="24" y="135" class="sans" font-size="12" fill="#787166">单独充当信任防线，以及 AI 应用该如何做纵深防御。</text>
+</svg>
